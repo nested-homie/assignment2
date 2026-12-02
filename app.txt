@@ -1,1 +1,2 @@
 This is my application.
+Adding new features
